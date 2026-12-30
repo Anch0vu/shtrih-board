@@ -1,0 +1,116 @@
+.tools.extended {
+  gap: 2px;
+}
+.tools.extended button.icon {
+  height: clamp(30px, calc((100dvh - 198px) / 22), 40px);
+  width: 38px;
+  min-width: 38px;
+  border-radius: 10px;
+}
+.tools.extended button.icon svg {
+  width: 23px;
+  height: 23px;
+}
+.tools.extended .pen-color {
+  bottom: 1px;
+}
+.widget-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13px;
+  font-weight: 550;
+  margin: 7px 5px 9px;
+  color: #444d62;
+}
+.widget-heading strong {
+  font-weight: 550;
+  color: #bb5703;
+}
+.table-picker {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 4px;
+  padding: 3px 4px 11px;
+}
+.table-picker button {
+  border: 1px solid #d5dbe6;
+  border-radius: 4px;
+  aspect-ratio: 1/1;
+}
+.table-picker button.on {
+  background: #ffead0;
+  border-color: #fca455;
+}
+.table-picker button:hover,
+.table-picker button:focus-visible {
+  background: #ff8819;
+}
+.sticker-picker {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 1px;
+  margin-bottom: 4px;
+}
+.sticker-picker button {
+  font-family: 'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif;
+  font-size: 24px;
+  border-radius: 10px;
+  height: 39px;
+}
+.sticker-picker button svg {
+  width: 26px;
+  height: 26px;
+}
+.sticker-picker button:hover {
+  background: #f4f6fb;
+}
+button.icon.widget-cta {
+  font-size: 13px;
+  padding: 0 12px 0 9px;
+  white-space: nowrap;
+  color: #c55300;
+  background: var(--active);
+  font-weight: 550;
+}
+button.icon.widget-cta:hover {
+  background: #ffead0;
+}
+.dice-count {
+  border-color: transparent;
+  padding: 7px;
+  min-width: 49px;
+  cursor: pointer;
+}
+.widget-form textarea {
+  font-size: 15px;
+  line-height: 1.55;
+  color: #232735;
+  font-weight: 430;
+  resize: vertical;
+  min-height: 72px;
+}
+.widget-form .danger {
+  color: #c53d48;
+}
+@media (max-height: 865px), (max-width: 719px) {
+  .compact .tools > button.icon:last-child {
+    position: sticky;
+    right: 0;
+    background: #fff;
+    box-shadow:
+      -8px 0 7px #ffffffed,
+      -1px 0 #e9edf5;
+    z-index: 2;
+  }
+  .compact .tools > button.icon:last-child.active {
+    background: var(--active);
+  }
+}
+@media (max-height: 459px) and (min-width: 510px) {
+  .compact .tools > button.icon:last-child {
+    right: auto;
+    bottom: 0;
+    box-shadow: 0 -7px 7px #ffffffed;
+  }
+}

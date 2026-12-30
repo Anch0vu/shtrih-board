@@ -1,0 +1,42 @@
+{
+  "name": "board",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run check && vite build && node scripts/prepare-sites-build.mjs && node scripts/build-server.mjs && node scripts/prepare-release.mjs",
+    "check": "tsc --noEmit",
+    "api": "node --disable-warning=ExperimentalWarning scripts/start.mjs --dev",
+    "start": "node scripts/start.mjs",
+    "start:accounts": "node dist/accounts.cjs",
+    "test": "node --test tests/*.test.ts",
+    "preview": "vite preview",
+    "test:sites": "node --test tests/sites-worker.test.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/caveat": "^6.0.1",
+    "@fontsource-variable/montserrat": "^6.0.1",
+    "@fontsource-variable/open-sans": "^6.0.1",
+    "@tabler/icons-react": "^3.63.0",
+    "@vitejs/plugin-react": "5.0.4",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^6.5.438",
+    "perfect-freehand": "^1.2.3",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "tweetnacl": "1.0.3",
+    "vite": "6.4.6",
+    "ws": "^8.23.4"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "1.2.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/ws": "^8.18.2",
+    "esbuild": "^0.28.2",
+    "prettier": "3.6.2",
+    "typescript": "^7.1.2"
+  }
+}
